@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   var WHATS = "5585997127121";
-  var DESTINO = "victorximenesponte@gmail.com";
+  var DESTINO = "593b7bb490629ddfa98e533618f72f52";
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
 
@@ -23,7 +23,7 @@
     var s = Object.assign({}, atual, { landing_url: atual.landing_url || location.href, referrer: atual.referrer || document.referrer || "" });
     if (temUtm) UTMS.forEach(function (k) { s[k] = (p.get(k) || "").trim(); });
     var txt = JSON.stringify(s);
-    document.cookie = KEY + "=" + encodeURIComponent(txt) + "; path=/; max-age=7776000; SameSite=Lax";
+    document.cookie = KEY + "=" + encodeURIComponent(txt) + "; path=/; max-age=7776000; SameSite=Lax; Secure";
     try { localStorage.setItem(KEY, txt); } catch (e) {}
     return s;
   }
